@@ -1,0 +1,1898 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thunder Turf Arena | Premium Sports Turf Booking</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Book premium courts for Football, Cricket, and Badminton at Thunder Turf Arena. Experience neon-lit, professional pitches with high-quality equipment rentals. Open daily 6:00 AM - 11:00 PM.">
+    <meta name="keywords" content="sports turf, book football pitch, cricket nets booking, badminton court, thunder turf arena, turf booking website, india sports booking">
+    
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#0B0F19',
+                        darkCard: '#151C2C',
+                        darkBorder: '#222D44',
+                        neonGreen: '#39FF14',
+                        neonCyan: '#00E5FF',
+                        neonOrange: '#FF5E00',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Beautiful embedded styles for custom components, neon glows & animations -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+        :root {
+            --color-dark-bg: #0B0F19;
+            --color-dark-card: #151C2C;
+            --color-dark-border: #222D44;
+            --color-neon-green: #39FF14;
+            --color-neon-cyan: #00E5FF;
+            --color-neon-orange: #FF5E00;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--color-dark-bg);
+            color: #F3F4F6;
+            overflow-x: hidden;
+        }
+
+        .font-sporty {
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        /* Custom Scrollbars */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--color-dark-bg);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--color-dark-border);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--color-neon-green);
+            box-shadow: 0 0 8px var(--color-neon-green);
+        }
+
+        /* Neon Glow Helpers */
+        .neon-text-green {
+            color: var(--color-neon-green);
+            text-shadow: 0 0 10px rgba(57, 255, 20, 0.4);
+        }
+        .neon-text-cyan {
+            color: var(--color-neon-cyan);
+            text-shadow: 0 0 10px rgba(0, 229, 255, 0.4);
+        }
+        .neon-border-green {
+            border-color: var(--color-neon-green);
+            box-shadow: 0 0 15px rgba(57, 255, 20, 0.2);
+        }
+        .neon-border-cyan {
+            border-color: var(--color-neon-cyan);
+            box-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
+        }
+        .neon-bg-green {
+            background-color: var(--color-neon-green);
+            box-shadow: 0 0 20px rgba(57, 255, 20, 0.4);
+        }
+        .neon-bg-cyan {
+            background-color: var(--color-neon-cyan);
+            box-shadow: 0 0 20px rgba(0, 229, 255, 0.4);
+        }
+
+        /* Glassmorphism layouts */
+        .glass-card {
+            background: rgba(21, 28, 44, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--color-dark-border);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(0, 229, 255, 0.4);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 15px rgba(0, 229, 255, 0.1);
+        }
+
+        .btn-neon-green {
+            background-color: var(--color-neon-green);
+            color: #000000;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(57, 255, 20, 0.3);
+        }
+        .btn-neon-green:hover {
+            background-color: #ffffff;
+            box-shadow: 0 0 20px rgba(57, 255, 20, 0.6), 0 0 40px rgba(57, 255, 20, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .btn-neon-cyan {
+            background-color: transparent;
+            color: var(--color-neon-cyan);
+            border: 2px solid var(--color-neon-cyan);
+            font-weight: 700;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 229, 255, 0.1);
+        }
+        .btn-neon-cyan:hover {
+            background-color: var(--color-neon-cyan);
+            color: #000000;
+            box-shadow: 0 0 20px rgba(0, 229, 255, 0.5);
+            transform: translateY(-2px);
+        }
+
+        /* Pulsing Status Dot Animations */
+        .pulse-green {
+            box-shadow: 0 0 0 0 rgba(57, 255, 20, 0.7);
+            animation: pulse-green-anim 1.8s infinite;
+        }
+        @keyframes pulse-green-anim {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(57, 255, 20, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(57, 255, 20, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(57, 255, 20, 0); }
+        }
+
+        .pulse-red {
+            box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+            animation: pulse-red-anim 1.8s infinite;
+        }
+        @keyframes pulse-red-anim {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(239, 68, 68, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+        }
+
+        .slot-btn {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .slot-btn.available:hover {
+            border-color: var(--color-neon-cyan);
+            box-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
+            transform: scale(1.03);
+        }
+
+        .custom-checkbox:checked + label {
+            border-color: var(--color-neon-green);
+            box-shadow: 0 0 10px rgba(57, 255, 20, 0.2);
+        }
+
+        @keyframes slide-in {
+            0% { transform: translateY(100%) translateX(50%); opacity: 0; }
+            100% { transform: translateY(0) translateX(0); opacity: 1; }
+        }
+        .toast-slide-in {
+            animation: slide-in 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="bg-darkBg text-gray-200 min-h-screen flex flex-col">
+
+    <!-- Top Announcement Banner -->
+    <div id="closure-banner" class="bg-gradient-to-r from-orange-600/90 to-red-600/90 text-white py-2.5 px-4 text-center text-sm font-semibold tracking-wide hidden relative z-50 shadow-md">
+        <div class="max-w-7xl mx-auto flex items-center justify-center gap-2">
+            <span id="closure-banner-text">🔧 Wednesday Pitch Restoration Notice: Slots locked.</span>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- PUBLIC CLIENT VIEW PORTAL                  -->
+    <!-- ========================================== -->
+    <div id="public-view" class="flex flex-col min-h-screen">
+        
+        <!-- Navigation Header -->
+        <header class="sticky top-0 z-40 bg-darkCard/80 backdrop-blur-md border-b border-darkBorder">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-20">
+                    <a href="#" class="flex items-center gap-2.5 group">
+                        <div class="h-10 w-10 rounded-xl bg-gradient-to-tr from-neonGreen to-neonCyan flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-300">
+                            <i class="fa-solid fa-bolt text-darkBg text-xl font-bold"></i>
+                        </div>
+                        <div>
+                            <span class="font-sporty font-extrabold text-lg sm:text-xl tracking-wider text-white">THUNDER</span>
+                            <span class="font-sporty font-extrabold text-lg sm:text-xl tracking-wider neon-text-green ml-0.5">TURF</span>
+                        </div>
+                    </a>
+
+                    <!-- Nav Links -->
+                    <nav class="hidden md:flex items-center gap-8 text-sm font-semibold tracking-wider uppercase text-gray-400">
+                        <a href="#about" class="hover:text-neonGreen transition duration-200">About</a>
+                        <a href="#timings" class="hover:text-neonGreen transition duration-200">Timings</a>
+                        <a href="#games" class="hover:text-neonGreen transition duration-200">Arenas</a>
+                        <a href="#pricing" class="hover:text-neonGreen transition duration-200">Pricing</a>
+                        <a href="#booking" class="hover:text-neonGreen transition duration-200">Book Slots</a>
+                        <a href="#my-bookings" class="hover:text-neonGreen transition duration-200">My Tickets</a>
+                    </nav>
+
+                    <div class="flex items-center gap-4">
+                        <a href="tel:+919843510823" class="hidden lg:flex items-center gap-2 text-sm text-gray-400 hover:text-white font-medium transition duration-200">
+                            <i class="fa-solid fa-phone text-neonGreen"></i>
+                            <span>+91 9843510823</span>
+                        </a>
+                        <a href="#booking" class="btn-neon-green px-5 sm:px-6 py-2.5 rounded-xl text-sm font-bold tracking-wider uppercase">
+                            Book Now
+                        </a>
+                        
+                        <!-- Mobile Hamburger Button -->
+                        <button id="mobile-menu-btn" class="md:hidden text-gray-400 hover:text-white focus:outline-none p-2" aria-label="Toggle Menu">
+                            <i class="fa-solid fa-bars text-2xl"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden bg-darkCard border-b border-darkBorder px-4 pt-2 pb-6 space-y-3">
+                <a href="#about" class="block py-2 text-base font-semibold text-gray-300 hover:text-neonGreen">About</a>
+                <a href="#timings" class="block py-2 text-base font-semibold text-gray-300 hover:text-neonGreen">Timings</a>
+                <a href="#games" class="block py-2 text-base font-semibold text-gray-300 hover:text-neonGreen">Arenas</a>
+                <a href="#pricing" class="block py-2 text-base font-semibold text-gray-300 hover:text-neonGreen">Pricing</a>
+                <a href="#booking" class="block py-2 text-base font-semibold text-gray-300 hover:text-neonGreen">Book Slots</a>
+                <a href="#my-bookings" class="block py-2 text-base font-semibold text-gray-300 hover:text-neonGreen">My Tickets</a>
+                <div class="border-t border-darkBorder pt-4 flex flex-col gap-2">
+                    <a href="tel:+919843510823" class="flex items-center gap-2 text-sm text-gray-400">
+                        <i class="fa-solid fa-phone text-neonGreen"></i>
+                        <span>+91 9843510823</span>
+                    </a>
+                    <a href="mailto:deepi010206@gmail.com" class="flex items-center gap-2 text-sm text-gray-400">
+                        <i class="fa-solid fa-envelope text-neonCyan"></i>
+                        <span>deepi010206@gmail.com</span>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="relative min-h-[80vh] flex items-center justify-center bg-black overflow-hidden py-16">
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=1920&q=80" 
+                     alt="Sports Turf Arena" class="w-full h-full object-cover opacity-35 object-center">
+                <div class="absolute inset-0 bg-gradient-to-t from-darkBg via-darkBg/60 to-transparent"></div>
+                <div class="absolute inset-0 bg-gradient-to-r from-darkBg via-transparent to-darkBg"></div>
+            </div>
+
+            <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-darkBorder mb-6 backdrop-blur-sm">
+                    <span class="h-2.5 w-2.5 rounded-full bg-neonGreen pulse-green"></span>
+                    <span class="text-xs uppercase font-extrabold tracking-widest text-gray-300 font-sporty">Booking Slots Active</span>
+                </div>
+                
+                <h1 class="font-sporty font-black text-4xl sm:text-6xl md:text-7xl uppercase tracking-tight text-white mb-6">
+                    DOMINATE YOUR <br>
+                    <span class="bg-gradient-to-r from-neonGreen to-neonCyan bg-clip-text text-transparent drop-shadow-lg">ARENA</span>
+                </h1>
+                
+                <p class="max-w-2xl mx-auto text-base sm:text-xl text-gray-300 mb-10 leading-relaxed font-light">
+                    Welcome to <span class="font-bold text-white">Thunder Turf Arena</span>. Elevate your sports match with pro-grade facilities in Football, Cricket, and Badminton. Lock in your session today!
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#booking" class="btn-neon-green px-8 py-4 rounded-xl text-base font-bold tracking-wider uppercase w-full sm:w-auto text-center">
+                        Book Arena Slot
+                    </a>
+                    <a href="#pricing" class="btn-neon-cyan px-8 py-4 rounded-xl text-base font-bold tracking-wider uppercase w-full sm:w-auto text-center">
+                        View Rates
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timings & Current Status Bar -->
+        <section id="timings" class="py-12 relative z-20 -mt-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glass-card p-6 sm:p-8 rounded-3xl grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 shadow-2xl items-center">
+                <div class="flex items-center gap-4 md:border-r border-darkBorder md:pr-8 py-2">
+                    <div class="h-12 w-12 rounded-2xl bg-darkBg/60 border border-darkBorder flex items-center justify-center">
+                        <i class="fa-solid fa-door-open text-neonGreen text-xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-gray-500 uppercase tracking-widest font-bold">Turf Status</div>
+                        <div class="flex items-center mt-1">
+                            <span id="live-status-indicator" class="h-2.5 w-2.5 rounded-full bg-green-500 mr-2"></span>
+                            <span id="live-status-text" class="text-xs font-bold text-green-400 font-sporty">LOADING...</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4 md:border-r border-darkBorder md:pr-8 py-2">
+                    <div class="h-12 w-12 rounded-2xl bg-darkBg/60 border border-darkBorder flex items-center justify-center">
+                        <i class="fa-solid fa-clock text-neonCyan text-xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-gray-500 uppercase tracking-widest font-bold">Opening Hours</div>
+                        <div class="text-base text-white font-bold font-sporty mt-0.5">06:00 AM - 11:00 PM</div>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4 py-2">
+                    <div class="h-12 w-12 rounded-2xl bg-darkBg/60 border border-darkBorder flex items-center justify-center">
+                        <i class="fa-solid fa-business-time text-neonOrange text-xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-gray-500 uppercase tracking-widest font-bold">Current System Time</div>
+                        <div id="live-time" class="text-base text-white font-bold font-sporty mt-0.5">--:-- --</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="font-sporty font-extrabold text-3xl sm:text-4xl text-white uppercase tracking-tight mb-6">
+                        Premium Arena in <span class="neon-text-green">Thunder City</span>
+                    </h2>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        Experience play on premium quality shock-absorbing surfaces. Thunder Turf Arena features professionally designed football cages, standard cricket pitches with netting support, and wooden base badminton courts. Complete floodlighting allows non-stop play all evening.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-center gap-3">
+                            <span class="text-neonGreen text-lg"><i class="fa-solid fa-circle-check"></i></span>
+                            <span class="text-sm font-semibold">FIFA Pro Artificial Turf</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="text-neonCyan text-lg"><i class="fa-solid fa-circle-check"></i></span>
+                            <span class="text-sm font-semibold">Evening Floodlights</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="text-neonGreen text-lg"><i class="fa-solid fa-circle-check"></i></span>
+                            <span class="text-sm font-semibold">Professional Wickets</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="text-neonCyan text-lg"><i class="fa-solid fa-circle-check"></i></span>
+                            <span class="text-sm font-semibold">Clean Shower Rooms</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative rounded-3xl overflow-hidden border border-darkBorder h-[300px] sm:h-[400px]">
+                    <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1200&q=80" 
+                         alt="Football Turf Arena" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkBg/90 via-transparent to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h4 class="font-sporty font-bold text-lg text-white">WORLD CLASS SPORTS COMPLEX</h4>
+                        <p class="text-xs text-neonGreen mt-0.5">Top-tier venues for Football, Cricket & Badminton</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Arenas Available Grid -->
+        <section id="games" class="py-16 bg-darkCard/40 border-y border-darkBorder">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="font-sporty font-extrabold text-3xl sm:text-4xl text-white uppercase tracking-wider mb-4">
+                        Explore Our <span class="neon-text-cyan">Arenas</span>
+                    </h2>
+                    <div class="h-1 w-20 bg-neonCyan mx-auto rounded-full"></div>
+                    <p class="text-gray-400 mt-4">
+                        All courts are open for hourly bookings. Racket sets and balls are available as additional rentals during checkout.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Football Pitch Card -->
+                    <div class="group rounded-3xl overflow-hidden border border-darkBorder bg-darkCard flex flex-col hover:-translate-y-2 transition-transform duration-300">
+                        <div class="h-56 relative overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=800&q=80" 
+                                 alt="Football Pitch" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-4 left-4 bg-neonGreen text-darkBg font-sporty font-bold text-xs uppercase px-3 py-1.5 rounded-xl shadow-lg">
+                                Football
+                            </span>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <div>
+                                <h3 class="font-sporty font-bold text-xl text-white mb-2">5v5 / 7v7 Football Cage</h3>
+                                <p class="text-sm text-gray-400 leading-relaxed mb-6">
+                                    Top-quality artificial turf layout surrounded by safety nets. Excellent drainage system ensuring game continuity during light rains.
+                                </p>
+                            </div>
+                            <div class="border-t border-darkBorder pt-4 flex items-center justify-between">
+                                <div>
+                                    <span class="text-xs text-gray-500 uppercase">Hourly Rent</span>
+                                    <div class="font-sporty font-extrabold text-xl text-neonGreen">₹800<span class="text-xs text-gray-400 font-normal">/hr</span></div>
+                                </div>
+                                <a href="#booking" class="text-xs uppercase font-extrabold tracking-wider text-white hover:text-neonGreen transition" onclick="document.getElementById('tab-football').click();">
+                                    Book Cage <i class="fa-solid fa-arrow-right ml-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cricket nets Pitch Card -->
+                    <div class="group rounded-3xl overflow-hidden border border-darkBorder bg-darkCard flex flex-col hover:-translate-y-2 transition-transform duration-300">
+                        <div class="h-56 relative overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1531415080290-bc9b89980a65?auto=format&fit=crop&w=800&q=80" 
+                                 alt="Cricket nets" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-4 left-4 bg-neonCyan text-darkBg font-sporty font-bold text-xs uppercase px-3 py-1.5 rounded-xl shadow-lg">
+                                Cricket
+                            </span>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <div>
+                                <h3 class="font-sporty font-bold text-xl text-white mb-2">Turf Cricket Net Wicket</h3>
+                                <p class="text-sm text-gray-400 leading-relaxed mb-6">
+                                    Standard bounce training pitch. Enclosed with high nets, equipped with bowling machines and professional lighting setup.
+                                </p>
+                            </div>
+                            <div class="border-t border-darkBorder pt-4 flex items-center justify-between">
+                                <div>
+                                    <span class="text-xs text-gray-500 uppercase">Hourly Rent</span>
+                                    <div class="font-sporty font-extrabold text-xl text-neonCyan">₹1000<span class="text-xs text-gray-400 font-normal">/hr</span></div>
+                                </div>
+                                <a href="#booking" class="text-xs uppercase font-extrabold tracking-wider text-white hover:text-neonCyan transition" onclick="document.getElementById('tab-cricket').click();">
+                                    Book Net <i class="fa-solid fa-arrow-right ml-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Badminton Court Card -->
+                    <div class="group rounded-3xl overflow-hidden border border-darkBorder bg-darkCard flex flex-col hover:-translate-y-2 transition-transform duration-300">
+                        <div class="h-56 relative overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=800&q=80" 
+                                 alt="Badminton court" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-4 left-4 bg-neonOrange text-white font-sporty font-bold text-xs uppercase px-3 py-1.5 rounded-xl shadow-lg">
+                                Badminton
+                            </span>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col justify-between">
+                            <div>
+                                <h3 class="font-sporty font-bold text-xl text-white mb-2">Wood-Mat Badminton Court</h3>
+                                <p class="text-sm text-gray-400 leading-relaxed mb-6">
+                                    Synthetic mats fitted over seasoned wooden base providing correct court bounce and knee-joint cushioning. High indoor ceiling setup.
+                                </p>
+                            </div>
+                            <div class="border-t border-darkBorder pt-4 flex items-center justify-between">
+                                <div>
+                                    <span class="text-xs text-gray-500 uppercase">Hourly Rent</span>
+                                    <div class="font-sporty font-extrabold text-xl text-neonOrange">₹500<span class="text-xs text-gray-400 font-normal">/hr</span></div>
+                                </div>
+                                <a href="#booking" class="text-xs uppercase font-extrabold tracking-wider text-white hover:text-neonOrange transition" onclick="document.getElementById('tab-badminton').click();">
+                                    Book Court <i class="fa-solid fa-arrow-right ml-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing & Gear Rates -->
+        <section id="pricing" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="font-sporty font-extrabold text-3xl sm:text-4xl text-white uppercase tracking-wider mb-4">
+                    Pricing & <span class="neon-text-green">Equipment Bundles</span>
+                </h2>
+                <p class="text-gray-400">
+                    Transparent pricing lists for all sports. Equipment kits include premium rackets, balls, and bib sets.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Football Pricing -->
+                <div class="glass-card p-8 rounded-3xl relative border-t-4 border-t-neonGreen flex flex-col justify-between">
+                    <div>
+                        <div class="font-sporty font-bold text-lg text-white mb-6 uppercase flex items-center justify-between">
+                            <span>Football Pitch</span>
+                            <span class="text-3xl">⚽</span>
+                        </div>
+                        <div class="space-y-6">
+                            <div class="bg-darkBg/60 p-4 rounded-2xl border border-darkBorder">
+                                <span class="text-xs text-gray-500 uppercase">Base Pitch Rental</span>
+                                <div class="font-sporty font-black text-3xl text-white mt-1">₹800 <span class="text-xs text-gray-400 font-normal">/hour</span></div>
+                            </div>
+                            <div class="bg-darkBg/60 p-4 rounded-2xl border border-darkBorder">
+                                <span class="text-xs text-gray-500 uppercase">With Gear Package</span>
+                                <div class="font-sporty font-black text-3xl text-neonGreen mt-1">₹1000 <span class="text-xs text-gray-400 font-normal">/hour</span></div>
+                                <p class="text-xs text-gray-400 mt-2">Includes: 2x Leather footballs, team bibs, and cone grids.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#booking" class="btn-neon-green py-3.5 rounded-xl font-bold uppercase text-xs tracking-wider text-center mt-8 block w-full" onclick="document.getElementById('tab-football').click();">
+                        Book Football
+                    </a>
+                </div>
+
+                <!-- Cricket Pricing -->
+                <div class="glass-card p-8 rounded-3xl relative border-t-4 border-t-neonCyan flex flex-col justify-between">
+                    <div>
+                        <div class="font-sporty font-bold text-lg text-white mb-6 uppercase flex items-center justify-between">
+                            <span>Cricket Nets</span>
+                            <span class="text-3xl">🏏</span>
+                        </div>
+                        <div class="space-y-6">
+                            <div class="bg-darkBg/60 p-4 rounded-2xl border border-darkBorder">
+                                <span class="text-xs text-gray-500 uppercase">Base Nets Rental</span>
+                                <div class="font-sporty font-black text-3xl text-white mt-1">₹1000 <span class="text-xs text-gray-400 font-normal">/hour</span></div>
+                            </div>
+                            <div class="bg-darkBg/60 p-4 rounded-2xl border border-darkBorder">
+                                <span class="text-xs text-gray-500 uppercase">With Gear Package</span>
+                                <div class="font-sporty font-black text-3xl text-neonCyan mt-1">₹1300 <span class="text-xs text-gray-400 font-normal">/hour</span></div>
+                                <p class="text-xs text-gray-400 mt-2">Includes: English willow bats, cricket ball sets, pads, helmets, & gloves.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#booking" class="btn-neon-cyan py-3.5 rounded-xl font-bold uppercase text-xs tracking-wider text-center mt-8 block w-full" onclick="document.getElementById('tab-cricket').click();">
+                        Book Cricket
+                    </a>
+                </div>
+
+                <!-- Badminton Pricing -->
+                <div class="glass-card p-8 rounded-3xl relative border-t-4 border-t-neonOrange flex flex-col justify-between">
+                    <div>
+                        <div class="font-sporty font-bold text-lg text-white mb-6 uppercase flex items-center justify-between">
+                            <span>Badminton Court</span>
+                            <span class="text-3xl">🏸</span>
+                        </div>
+                        <div class="space-y-6">
+                            <div class="bg-darkBg/60 p-4 rounded-2xl border border-darkBorder">
+                                <span class="text-xs text-gray-500 uppercase">Base Court Rental</span>
+                                <div class="font-sporty font-black text-3xl text-white mt-1">₹500 <span class="text-xs text-gray-400 font-normal">/hour</span></div>
+                            </div>
+                            <div class="bg-darkBg/60 p-4 rounded-2xl border border-darkBorder">
+                                <span class="text-xs text-gray-500 uppercase">With Gear Package</span>
+                                <div class="font-sporty font-black text-3xl text-[#FF5E00] mt-1">₹650 <span class="text-xs text-gray-400 font-normal">/hour</span></div>
+                                <p class="text-xs text-gray-400 mt-2">Includes: 4x Carbon fiber rackets and a box of feather shuttles.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#booking" class="py-3.5 rounded-xl font-bold uppercase text-xs tracking-wider text-center mt-8 block w-full text-white border-2 border-neonOrange hover:bg-neonOrange hover:text-white transition duration-300" onclick="document.getElementById('tab-badminton').click();">
+                        Book Badminton
+                    </a>
+                </div>
+            </div>
+
+            <!-- Evening Surcharge Alert -->
+            <div class="mt-8 bg-slate-950/40 border border-yellow-500/20 rounded-2xl p-4 flex items-center gap-3 text-xs text-yellow-400 max-w-3xl mx-auto">
+                <span>💡</span>
+                <p><strong>Floodlight Surcharge:</strong> Evening bookings between <strong>6:00 PM and 11:00 PM</strong> incur a lighting surcharge of <strong>₹200/hour</strong>, calculated automatically during checkout.</p>
+            </div>
+        </section>
+
+        <!-- Pre-Booking Form Section -->
+        <section id="booking" class="py-16 bg-darkCard/30 border-t border-darkBorder relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <h2 class="font-sporty font-extrabold text-3xl sm:text-4xl text-white uppercase tracking-wider mb-4">
+                        Secure Your <span class="neon-text-green">Arena Slot</span>
+                    </h2>
+                    <p class="text-gray-400">
+                        Check live slot availability, toggle equipment rentals, and confirm your turf reservation details below.
+                    </p>
+                </div>
+
+                <!-- Booking Panel Layout -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Left and Middle Panels -->
+                    <div class="lg:col-span-2 space-y-6">
+                        <!-- Date & Sport Selector -->
+                        <div class="glass-card p-6 sm:p-8 rounded-3xl">
+                            <h3 class="font-sporty font-bold text-lg text-white mb-6 flex items-center gap-2">
+                                <span class="text-neonGreen">1.</span> Select Date & Game
+                            </h3>
+                            
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="booking-date" class="block text-xs uppercase font-extrabold text-gray-400 tracking-wider mb-2.5">
+                                        Choose Match Date
+                                    </label>
+                                    <input type="date" id="booking-date" class="w-full bg-darkBg border border-darkBorder rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-neonGreen transition duration-200">
+                                </div>
+                                
+                                <div>
+                                    <span class="block text-xs uppercase font-extrabold text-gray-400 tracking-wider mb-2.5">
+                                        Select Sport Arena
+                                    </span>
+                                    <div class="grid grid-cols-3 gap-2">
+                                        <button type="button" id="tab-football" data-game="football" class="game-tab py-3 px-2 border rounded-xl font-sporty text-xs uppercase font-bold text-center flex flex-col items-center justify-center gap-1.5 neon-border-green text-green-400 bg-emerald-950/20 transition-all duration-200">
+                                            <span class="text-lg">⚽</span>
+                                            <span>Football</span>
+                                        </button>
+                                        <button type="button" id="tab-cricket" data-game="cricket" class="game-tab py-3 px-2 border border-slate-800 text-gray-400 hover:border-slate-600 rounded-xl font-sporty text-xs uppercase font-bold text-center flex flex-col items-center justify-center gap-1.5 transition-all duration-200">
+                                            <span class="text-lg">🏏</span>
+                                            <span>Cricket</span>
+                                        </button>
+                                        <button type="button" id="tab-badminton" data-game="badminton" class="game-tab py-3 px-2 border border-slate-800 text-gray-400 hover:border-slate-600 rounded-xl font-sporty text-xs uppercase font-bold text-center flex flex-col items-center justify-center gap-1.5 transition-all duration-200">
+                                            <span class="text-lg">🏸</span>
+                                            <span>Badminton</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slots Grid -->
+                        <div class="glass-card p-6 sm:p-8 rounded-3xl">
+                            <h3 class="font-sporty font-bold text-lg text-white mb-4 flex items-center gap-2">
+                                <span class="text-neonGreen">2.</span> Choose an Available Slot
+                            </h3>
+                            <p class="text-xs text-gray-500 mb-6">
+                                Sessions operate hourly. Bookings after 6:00 PM include a floodlight charge.
+                            </p>
+                            
+                            <div id="slots-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3.5">
+                                <!-- Populated dynamically by script -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Side checkout panel -->
+                    <div class="space-y-6">
+                        <!-- Invoice summary card -->
+                        <div id="booking-summary-card" class="glass-card p-6 sm:p-8 rounded-3xl relative overflow-hidden transition duration-300 opacity-40">
+                            <div class="absolute -right-16 -top-16 w-32 h-32 bg-neonGreen/10 blur-3xl rounded-full"></div>
+                            
+                            <h3 class="font-sporty font-bold text-lg text-white mb-6 flex items-center gap-2">
+                                <i class="fa-solid fa-receipt text-neonGreen"></i> Summary & Cost
+                            </h3>
+                            
+                            <div class="space-y-4 mb-6 border-b border-darkBorder/60 pb-5">
+                                <div class="flex justify-between items-start text-sm">
+                                    <span class="text-gray-400">Arena:</span>
+                                    <span id="sum-game-name" class="font-bold text-white text-right">Select slot</span>
+                                </div>
+                                <div class="flex justify-between items-start text-sm">
+                                    <span class="text-gray-400">Schedule:</span>
+                                    <span id="sum-game-time" class="font-bold text-white text-right">--:--</span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-3 mb-6 text-sm">
+                                <div class="flex justify-between">
+                                    <span class="text-gray-400">Base Pitch Rate:</span>
+                                    <span id="sum-base-cost" class="font-sporty text-white font-medium">₹0</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-400">Floodlights surcharge:</span>
+                                    <span id="sum-peak-surcharge" class="font-sporty text-white font-medium">₹0</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-400">Equipment Rental:</span>
+                                    <span id="sum-equip-cost" class="font-sporty text-white font-medium">₹0</span>
+                                </div>
+                            </div>
+
+                            <!-- Equipment add-on checkbox -->
+                            <div class="mb-6 bg-darkBg/60 p-4 rounded-xl border border-darkBorder">
+                                <div class="flex items-center gap-3">
+                                    <input type="checkbox" id="include-equipments" class="custom-checkbox w-4.5 h-4.5 accent-neonGreen rounded cursor-pointer">
+                                    <label for="include-equipments" class="text-xs text-gray-300 font-semibold cursor-pointer select-none">
+                                        Include Equipment Package
+                                    </label>
+                                </div>
+                                <p class="text-[10px] text-gray-500 mt-1.5 pl-7">
+                                    Includes professional playing kit, jerseys, bibs, and balls.
+                                </p>
+                            </div>
+
+                            <div class="flex justify-between items-end border-t border-darkBorder pt-4">
+                                <div>
+                                    <span class="text-xs text-gray-500 uppercase font-bold tracking-wider">Total Bill</span>
+                                    <div class="text-xs text-gray-600">GST inclusive</div>
+                                </div>
+                                <span id="sum-total-cost" class="font-sporty font-black text-3xl text-neonGreen neon-text-green">₹0</span>
+                            </div>
+                        </div>
+
+                        <!-- Customer validation form -->
+                        <div class="glass-card p-6 sm:p-8 rounded-3xl">
+                            <h3 class="font-sporty font-bold text-lg text-white mb-6 flex items-center gap-2">
+                                <i class="fa-solid fa-user-pen text-neonGreen"></i> Customer Information
+                            </h3>
+                            
+                            <!-- Form handling validations -->
+                            <form id="booking-form-inner" class="space-y-4" novalidate>
+                                <div>
+                                    <label for="user-name" class="block text-xs text-gray-400 font-bold uppercase tracking-wider mb-2">Full Name</label>
+                                    <input type="text" id="user-name" required placeholder="e.g. Rahul Sharma" class="w-full bg-darkBg border border-darkBorder rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-neonGreen transition duration-200">
+                                    <span id="error-name" class="text-[11px] text-red-500 mt-1 hidden">Please enter your full name.</span>
+                                </div>
+
+                                <div>
+                                    <label for="user-email" class="block text-xs text-gray-400 font-bold uppercase tracking-wider mb-2">Email Address</label>
+                                    <input type="email" id="user-email" required placeholder="e.g. rahul@example.com" class="w-full bg-darkBg border border-darkBorder rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-neonGreen transition duration-200">
+                                    <span id="error-email" class="text-[11px] text-red-500 mt-1 hidden">Please enter a valid email address.</span>
+                                </div>
+
+                                <div>
+                                    <label for="user-phone" class="block text-xs text-gray-400 font-bold uppercase tracking-wider mb-2">Contact Number</label>
+                                    <input type="tel" id="user-phone" required placeholder="e.g. 9876543210 (10-digits)" pattern="[0-9]{10}" class="w-full bg-darkBg border border-darkBorder rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-neonGreen transition duration-200">
+                                    <span id="error-phone" class="text-[11px] text-red-500 mt-1 hidden">Enter a valid 10-digit mobile number.</span>
+                                </div>
+
+                                <button type="submit" id="submit-booking-btn" disabled class="w-full py-4 rounded-xl text-sm font-bold uppercase tracking-widest text-center mt-4 transition duration-300 opacity-50 cursor-not-allowed bg-slate-800 border border-slate-700 text-gray-400 flex items-center justify-center gap-2">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                    <span>Confirm via WhatsApp</span>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- User Bookings List -->
+        <section id="my-bookings" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-darkBorder">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="font-sporty font-extrabold text-3xl sm:text-4xl text-white uppercase tracking-wider mb-4">
+                    My Booked <span class="neon-text-cyan">Tickets</span>
+                </h2>
+                <div class="h-1 w-20 bg-neonCyan mx-auto rounded-full"></div>
+                <p class="text-gray-400 mt-4">
+                    Display of your session receipts saved locally in this browser cache.
+                </p>
+            </div>
+
+            <div id="my-bookings-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Populated dynamically -->
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-darkCard border-t border-darkBorder pt-16 pb-8 mt-auto">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                    <div class="space-y-4 col-span-1 md:col-span-2">
+                        <a href="#" class="flex items-center gap-2.5">
+                            <div class="h-10 w-10 rounded-xl bg-gradient-to-tr from-neonGreen to-neonCyan flex items-center justify-center shadow-lg">
+                                <i class="fa-solid fa-bolt text-darkBg text-xl font-bold"></i>
+                            </div>
+                            <div>
+                                <span class="font-sporty font-extrabold text-xl tracking-wider text-white">THUNDER</span>
+                                <span class="font-sporty font-extrabold text-xl tracking-wider neon-text-green ml-0.5">TURF</span>
+                            </div>
+                        </a>
+                        <p class="text-sm text-gray-400 max-w-sm leading-relaxed pt-2">
+                            World-class AstroTurf and wooden base courts. Providing football cages, cricket netting support, and badminton slots. Fully lit for nighttime games.
+                        </p>
+                        <!-- Socials -->
+                        <div class="flex items-center gap-4 pt-2">
+                            <a href="#" class="h-9 w-9 rounded-lg bg-darkBg border border-darkBorder flex items-center justify-center text-gray-400 hover:text-neonGreen hover:border-neonGreen transition"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="h-9 w-9 rounded-lg bg-darkBg border border-darkBorder flex items-center justify-center text-gray-400 hover:text-neonGreen hover:border-neonGreen transition"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="h-9 w-9 rounded-lg bg-darkBg border border-darkBorder flex items-center justify-center text-gray-400 hover:text-neonGreen hover:border-neonGreen transition"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#" class="h-9 w-9 rounded-lg bg-darkBg border border-darkBorder flex items-center justify-center text-gray-400 hover:text-neonGreen hover:border-neonGreen transition"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="font-sporty font-bold text-white uppercase text-sm tracking-wider mb-5">Quick Access</h4>
+                        <ul class="space-y-3 text-sm text-gray-400">
+                            <li><a href="#about" class="hover:text-neonGreen transition">About Turf</a></li>
+                            <li><a href="#timings" class="hover:text-neonGreen transition">Timings</a></li>
+                            <li><a href="#games" class="hover:text-neonGreen transition">Arenas</a></li>
+                            <li><a href="#pricing" class="hover:text-neonGreen transition">Pricing</a></li>
+                            <li><a href="#booking" class="hover:text-neonGreen transition">Book Slots</a></li>
+
+                        </ul>
+                    </div>
+
+                    <div class="space-y-4">
+                        <h4 class="font-sporty font-bold text-white uppercase text-sm tracking-wider mb-1">Contact Arena</h4>
+                        <div class="space-y-3.5 text-sm text-gray-400">
+                            <div class="flex items-start gap-3">
+                                <span class="text-neonGreen mt-0.5"><i class="fa-solid fa-location-dot"></i></span>
+                                <span>102 Athletic Boulevard, Sports Zone, Sector 4, Chennai, Tamil Nadu, 600001</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="text-neonGreen"><i class="fa-solid fa-phone"></i></span>
+                                <a href="tel:+919843510823" class="hover:text-white transition">+91 9843510823</a>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="text-neonGreen"><i class="fa-solid fa-envelope"></i></span>
+                                <a href="mailto:deepi010206@gmail.com" class="hover:text-white transition">deepi010206@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border-t border-darkBorder pt-8 mt-12 flex flex-col md:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+                    <p>&copy; 2026 Thunder Turf Arena. All Rights Reserved. Indian Rupee Standard pricing active.</p>
+                    <div class="flex gap-6">
+                        <a href="#" class="hover:text-gray-400 transition">Terms of Service</a>
+                        <a href="#" class="hover:text-gray-400 transition">Privacy Policy</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- SECURE ADMIN PORTAL VIEW PANEL             -->
+    <!-- ========================================== -->
+    
+    <!-- Admin Login Screen (Hidden by Default) -->
+    <div id="admin-login-view" class="hidden min-h-screen bg-darkBg flex items-center justify-center p-4 relative">
+        <div class="absolute inset-0 z-0 opacity-10">
+            <img src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=1920&q=80" 
+                 alt="Stadium Grid Background" class="w-full h-full object-cover">
+        </div>
+        
+        <div class="glass-card max-w-md w-full p-8 rounded-3xl relative z-10 shadow-2xl border-neonCyan/30">
+            <div class="text-center mb-8">
+                <div class="h-12 w-12 rounded-2xl bg-gradient-to-tr from-neonCyan to-neonGreen flex items-center justify-center mx-auto shadow-lg mb-3">
+                    <i class="fa-solid fa-lock text-darkBg text-xl"></i>
+                </div>
+                <h2 class="font-sporty font-black text-2xl text-white uppercase tracking-wider">ADMIN CONTROL</h2>
+                <p class="text-xs text-gray-500 mt-1">Authorized access only. Sign in to view bookings.</p>
+            </div>
+            
+            <form id="admin-login-form" class="space-y-5">
+                <div>
+                    <label for="admin-user" class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Username</label>
+                    <input type="text" id="admin-user" required placeholder="Enter username" class="w-full bg-darkBg border border-darkBorder rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-neonCyan transition duration-200">
+                </div>
+                <div>
+                    <label for="admin-pass" class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Password</label>
+                    <input type="password" id="admin-pass" required placeholder="••••••••" class="w-full bg-darkBg border border-darkBorder rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-neonCyan transition duration-200">
+                </div>
+                
+                <span id="admin-login-error" class="text-xs text-red-500 hidden text-center block font-semibold">
+                    ⚠️ Invalid username or password configuration.
+                </span>
+
+                <button type="submit" class="w-full btn-neon-cyan py-3.5 rounded-xl font-bold uppercase tracking-widest text-sm flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-right-to-bracket"></i> Authenticate Login
+                </button>
+                
+                <div class="text-center pt-2">
+                    <a href="#" class="text-xs text-gray-400 hover:text-neonGreen transition underline">
+                        &larr; Back to Public Booking Site
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Live Dashboard Screen (Hidden by Default) -->
+    <div id="admin-dashboard-view" class="hidden min-h-screen bg-darkBg flex flex-col">
+        <!-- Admin Dashboard Header -->
+        <header class="bg-darkCard border-b border-darkBorder py-5 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                    <div class="h-10 w-10 rounded-xl bg-neonCyan flex items-center justify-center">
+                        <i class="fa-solid fa-gauge-high text-darkBg text-lg font-bold"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-sporty font-black text-xl tracking-wider text-white">ARENA ADMIN PANEL</h1>
+                        <p class="text-xs text-neonCyan font-mono">Status: Connected to localStorage</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="#" class="text-xs text-gray-400 hover:text-white border border-slate-700 bg-slate-800/40 px-4 py-2.5 rounded-xl font-bold uppercase tracking-wider transition">
+                        <i class="fa-solid fa-globe mr-1.5"></i> Public Site
+                    </a>
+                    <button id="admin-logout-btn" class="text-xs text-red-400 hover:text-white border border-red-950/80 bg-red-950/30 px-4 py-2.5 rounded-xl font-bold uppercase tracking-wider transition">
+                        <i class="fa-solid fa-power-off mr-1.5"></i> End Session
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main class="flex-grow max-w-7xl w-full mx-auto p-4 sm:p-6 lg:p-8 space-y-8">
+            <!-- Summary Stats Counters -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Stat Card 1 -->
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold text-gray-400 uppercase">Total Bookings</span>
+                        <span class="h-8 w-8 rounded-lg bg-neonGreen/10 text-neonGreen flex items-center justify-center"><i class="fa-solid fa-calendar-check"></i></span>
+                    </div>
+                    <div id="stat-total-count" class="font-sporty font-extrabold text-3xl text-white">0</div>
+                    <p class="text-[10px] text-gray-500 mt-1">Active customer entries</p>
+                </div>
+                <!-- Stat Card 2 -->
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold text-gray-400 uppercase">Estimated Income</span>
+                        <span class="h-8 w-8 rounded-lg bg-neonCyan/10 text-neonCyan flex items-center justify-center"><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                    </div>
+                    <div id="stat-total-revenue" class="font-sporty font-extrabold text-3xl text-neonCyan">₹0</div>
+                    <p class="text-[10px] text-gray-500 mt-1">Based on local records</p>
+                </div>
+                <!-- Stat Card 3 -->
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold text-gray-400 uppercase">Football Arenas</span>
+                        <span class="h-8 w-8 rounded-lg bg-emerald-950 text-emerald-400 flex items-center justify-center">⚽</span>
+                    </div>
+                    <div id="stat-football-count" class="font-sporty font-extrabold text-3xl text-white">0</div>
+                    <p id="stat-football-rev" class="text-[10px] text-emerald-400 mt-1">₹0 earned</p>
+                </div>
+                <!-- Stat Card 4 -->
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold text-gray-400 uppercase">Cricket Nets</span>
+                        <span class="h-8 w-8 rounded-lg bg-sky-950 text-sky-400 flex items-center justify-center">🏏</span>
+                    </div>
+                    <div id="stat-cricket-count" class="font-sporty font-extrabold text-3xl text-white">0</div>
+                    <p id="stat-cricket-rev" class="text-[10px] text-sky-400 mt-1">₹0 earned</p>
+                </div>
+            </div>
+
+            <!-- Booking Management Table Panel -->
+            <div class="glass-card rounded-3xl overflow-hidden border border-darkBorder">
+                <div class="p-6 border-b border-darkBorder flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                    <div>
+                        <h3 class="font-sporty font-bold text-lg text-white">Active Turf Bookings Matrix</h3>
+                        <p class="text-xs text-gray-500">Live dataset loaded from local browser sessionStorage/localStorage array.</p>
+                    </div>
+                    <div>
+                        <button id="admin-wipe-btn" class="text-xs bg-red-950/40 border border-red-900/60 text-red-400 hover:bg-red-950 px-4 py-2 rounded-xl transition font-semibold">
+                            <i class="fa-solid fa-trash-can mr-1"></i> Clear All Data
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Table View -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm text-gray-300">
+                        <thead class="text-xs uppercase bg-slate-900/80 border-b border-darkBorder font-sporty text-gray-400">
+                            <tr>
+                                <th class="px-6 py-4">Customer Name</th>
+                                <th class="px-6 py-4">Contact Info</th>
+                                <th class="px-6 py-4">Arena/Game</th>
+                                <th class="px-6 py-4">Booking Date</th>
+                                <th class="px-6 py-4">Time Slot</th>
+                                <th class="px-6 py-4">Paid Total</th>
+                                <th class="px-6 py-4 text-center">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-bookings-table-body" class="divide-y divide-darkBorder/40">
+                            <!-- Populated dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+                
+                <!-- Empty State Indicator -->
+                <div id="admin-table-empty" class="hidden text-center py-12 text-gray-500">
+                    <span class="text-3xl block mb-2">📁</span>
+                    <p class="text-sm font-semibold">No active bookings recorded in the system.</p>
+                    <p class="text-xs text-gray-600 mt-1">Customer bookings will appear here instantly when confirmed.</p>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Admin Footer -->
+        <footer class="bg-darkCard py-6 text-center text-xs text-gray-600 border-t border-darkBorder mt-auto">
+            <p>&copy; 2026 Thunder Turf Arena. Admin Control System active. Hardcoded credentials apply.</p>
+        </footer>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- JAVASCRIPT LOGIC CONTROLLING SITE ACTIONS  -->
+    <!-- ========================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // ----------------------------------------------------
+            // CONFIGURATIONS
+            // ----------------------------------------------------
+            const TURF_CONTACT = "+919843510823";
+            const WHATSAPP_TARGET = "919843510823";
+            const BUSINESS_HOURS = { start: 6, end: 23 }; // 6 AM to 11 PM
+            const PEAK_START_HOUR = 18; // 6 PM onwards
+            const PEAK_SURCHARGE = 200; // ₹200 lighting surcharge
+
+            const GAMES_CONFIG = {
+                football: {
+                    name: "Football Arena",
+                    basePrice: 800,
+                    equipPrice: 200,
+                    icon: "⚽",
+                    color: "#39FF14"
+                },
+                cricket: {
+                    name: "Cricket Net Pitch",
+                    basePrice: 1000,
+                    equipPrice: 300,
+                    icon: "🏏",
+                    color: "#00E5FF"
+                },
+                badminton: {
+                    name: "Badminton Court",
+                    basePrice: 500,
+                    equipPrice: 150,
+                    icon: "🏸",
+                    color: "#FF5E00"
+                }
+            };
+
+            // ----------------------------------------------------
+            // SEEDING & LOCALSTORAGE INITIALIZATION
+            // ----------------------------------------------------
+            // Retrieve all turf bookings. We consolidate under key 'turfBookings'
+            let bookingsMasterList = JSON.parse(localStorage.getItem('turfBookings')) || [];
+            
+            // Check state of bookings. If empty, seed dummy records
+            if (bookingsMasterList.length === 0) {
+                initializeDummyBookings();
+            }
+
+            // Current booking state
+            let currentBooking = {
+                date: '',
+                game: 'football',
+                slot: null,
+                includeEquipment: false
+            };
+
+            // DOM Query Cache
+            const dateInput = document.getElementById('booking-date');
+            const gameTabs = document.querySelectorAll('.game-tab');
+            const slotsGrid = document.getElementById('slots-grid');
+            const includeEquipCheckbox = document.getElementById('include-equipments');
+            const bookingFormInner = document.getElementById('booking-form-inner');
+            const submitBtn = document.getElementById('submit-booking-btn');
+            const myBookingsList = document.getElementById('my-bookings-list');
+
+            // Price Summary Node Cache
+            const summaryCard = document.getElementById('booking-summary-card');
+            const sumGameName = document.getElementById('sum-game-name');
+            const sumGameTime = document.getElementById('sum-game-time');
+            const sumBaseCost = document.getElementById('sum-base-cost');
+            const sumPeakSurcharge = document.getElementById('sum-peak-surcharge');
+            const sumEquipCost = document.getElementById('sum-equip-cost');
+            const sumTotalCost = document.getElementById('sum-total-cost');
+
+            // Live status widgets
+            const liveTimeEl = document.getElementById('live-time');
+            const liveStatusTextEl = document.getElementById('live-status-text');
+            const liveStatusIndicator = document.getElementById('live-status-indicator');
+            const closureBanner = document.getElementById('closure-banner');
+            const closureBannerText = document.getElementById('closure-banner-text');
+
+            // Date picker setup (Restrict booking window to Today -> +14 Days)
+            const todayStr = getLocalDateString(new Date());
+            const maxDate = new Date();
+            maxDate.setDate(maxDate.getDate() + 14);
+            const maxDateStr = getLocalDateString(maxDate);
+
+            dateInput.value = todayStr;
+            dateInput.min = todayStr;
+            dateInput.max = maxDateStr;
+            currentBooking.date = todayStr;
+
+            // ----------------------------------------------------
+            // ROUTING HANDLER (Single-Page Views switcher)
+            // ----------------------------------------------------
+            function handleRouting() {
+                const hash = window.location.hash;
+                const publicView = document.getElementById('public-view');
+                const adminLoginView = document.getElementById('admin-login-view');
+                const adminDashboardView = document.getElementById('admin-dashboard-view');
+                
+                const isAuthorized = sessionStorage.getItem('admin_auth') === 'true';
+
+                // Reset views
+                publicView.classList.add('hidden');
+                adminLoginView.classList.add('hidden');
+                adminDashboardView.classList.add('hidden');
+
+                if (hash === '#admin') {
+                    if (isAuthorized) {
+                        adminDashboardView.classList.remove('hidden');
+                        renderAdminDashboard();
+                    } else {
+                        adminLoginView.classList.remove('hidden');
+                        document.getElementById('admin-login-error').classList.add('hidden');
+                        document.getElementById('admin-login-form').reset();
+                    }
+                    // Prevent page scroll to top or layout issues
+                    window.scrollTo(0, 0);
+                } else {
+                    publicView.classList.remove('hidden');
+                    // Reload customer slot layouts in case admin made cancellations
+                    renderSlots();
+                    renderMyBookings();
+                }
+            }
+
+            window.addEventListener('hashchange', handleRouting);
+            handleRouting(); // Call on load
+
+            // ----------------------------------------------------
+            // ADMIN LOGIN FORM MANAGEMENT
+            // ----------------------------------------------------
+            const adminLoginForm = document.getElementById('admin-login-form');
+            adminLoginForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const user = document.getElementById('admin-user').value.trim();
+                const pass = document.getElementById('admin-pass').value.trim();
+                const errorEl = document.getElementById('admin-login-error');
+
+                // Hardcoded Credentials
+                if (user === 'admin' && pass === 'thunder2026') {
+                    sessionStorage.setItem('admin_auth', 'true');
+                    errorEl.classList.add('hidden');
+                    window.location.hash = '#admin';
+                    handleRouting(); // Force immediate view switch
+                } else {
+                    errorEl.classList.remove('hidden');
+                }
+            });
+
+            // Admin Logout
+            document.getElementById('admin-logout-btn').addEventListener('click', () => {
+                sessionStorage.removeItem('admin_auth');
+                window.location.hash = '';
+            });
+
+            // Admin wipe bookings data
+            document.getElementById('admin-wipe-btn').addEventListener('click', () => {
+                if (confirm("🚨 DANGER ALERT!\nAre you sure you want to delete ALL booking records? This action clears the localStorage database completely.")) {
+                    bookingsMasterList = [];
+                    localStorage.setItem('turfBookings', JSON.stringify(bookingsMasterList));
+                    renderAdminDashboard();
+                    showToast("🧹 Database completely cleared.", "error");
+                }
+            });
+
+            // ----------------------------------------------------
+            // LIVE TIMINGS TICKER
+            // ----------------------------------------------------
+            function updateLiveStatus() {
+                const now = new Date();
+                const hours = now.getHours();
+                const minutes = now.getMinutes();
+                const ampm = hours >= 12 ? 'PM' : 'AM';
+                const formattedHour = hours % 12 || 12;
+                const formattedMin = minutes < 10 ? '0' + minutes : minutes;
+                
+                if (liveTimeEl) {
+                    liveTimeEl.textContent = `${formattedHour}:${formattedMin} ${ampm}`;
+                }
+
+                // Check operational window (6 AM - 11 PM)
+                if (hours >= BUSINESS_HOURS.start && hours < BUSINESS_HOURS.end) {
+                    liveStatusTextEl.textContent = "OPEN NOW";
+                    liveStatusTextEl.className = "text-xs font-bold text-green-400 neon-text-green font-sporty";
+                    liveStatusIndicator.className = "h-2.5 w-2.5 rounded-full bg-green-500 pulse-green mr-2";
+                } else {
+                    liveStatusTextEl.textContent = "CLOSED NOW";
+                    liveStatusTextEl.className = "text-xs font-bold text-red-400 font-sporty";
+                    liveStatusIndicator.className = "h-2.5 w-2.5 rounded-full bg-red-500 pulse-red mr-2";
+                }
+            }
+            setInterval(updateLiveStatus, 1000);
+            updateLiveStatus();
+
+            // ----------------------------------------------------
+            // HOLIDAYS & RESTRICTION RULES
+            // ----------------------------------------------------
+            function checkSpecialClosures(dateStr) {
+                const selectedDate = new Date(dateStr);
+                const dayOfWeek = selectedDate.getDay(); // 0: Sunday, 3: Wednesday
+                
+                if (dayOfWeek === 3) {
+                    // Wednesday Maintenance (Slots locked from 2 PM onwards)
+                    return {
+                        isModified: true,
+                        message: "🔧 Maintenance Schedule: Wednesday slots after 2:00 PM (14:00) are blocked for turf upkeep.",
+                        restrictHours: { start: 6, end: 14 }
+                    };
+                }
+                
+                if (dayOfWeek === 0) {
+                    // Sunday League Blockout (1 PM to 5 PM)
+                    return {
+                        isModified: true,
+                        message: "🏆 League Schedule: Sunday slots 1:00 PM - 5:00 PM (13:00 - 17:00) are reserved for local matches.",
+                        blockRange: { start: 13, end: 17 }
+                    };
+                }
+
+                return { isModified: false };
+            }
+
+            function updateClosureBanner(dateStr) {
+                const closure = checkSpecialClosures(dateStr);
+                if (closure.isModified) {
+                    closureBanner.classList.remove('hidden');
+                    closureBannerText.textContent = closure.message;
+                } else {
+                    closureBanner.classList.add('hidden');
+                }
+            }
+
+            // ----------------------------------------------------
+            // SLOT GENERATOR
+            // ----------------------------------------------------
+            function renderSlots() {
+                slotsGrid.innerHTML = '';
+                currentBooking.slot = null;
+                updatePriceSummary();
+
+                const selectedDateStr = dateInput.value;
+                const selectedGame = currentBooking.game;
+                const closure = checkSpecialClosures(selectedDateStr);
+
+                // Fetch bookings matching game & date
+                const activeBookedSlots = bookingsMasterList
+                    .filter(b => b.date === selectedDateStr && b.game === selectedGame)
+                    .map(b => b.slot);
+
+                // Disable past slots if checking today
+                const isCheckingToday = (selectedDateStr === todayStr);
+                const currentHour = new Date().getHours();
+
+                for (let hour = BUSINESS_HOURS.start; hour < BUSINESS_HOURS.end; hour++) {
+                    const slotButton = document.createElement('button');
+                    slotButton.type = 'button';
+                    const timeLabel = formatTimeRange(hour);
+
+                    let isPast = (isCheckingToday && hour <= currentHour);
+                    let isBooked = activeBookedSlots.includes(hour);
+                    let isRestricted = false;
+
+                    // Wednesday restriction
+                    if (closure.isModified && closure.restrictHours && hour >= closure.restrictHours.end) {
+                        isRestricted = true;
+                    }
+
+                    // Sunday block range
+                    if (closure.isModified && closure.blockRange && hour >= closure.blockRange.start && hour < closure.blockRange.end) {
+                        isBooked = true; // Mark blocked tournaments as booked
+                    }
+
+                    if (isPast) {
+                        slotButton.className = "slot-btn flex flex-col items-center justify-center p-3.5 bg-gray-900 border border-gray-800 rounded-xl opacity-40 cursor-not-allowed text-gray-600";
+                        slotButton.innerHTML = `<span class="text-xs font-semibold uppercase">Past</span><span class="font-sporty text-sm mt-1">${timeLabel}</span>`;
+                        slotButton.disabled = true;
+                    } else if (isBooked) {
+                        slotButton.className = "slot-btn flex flex-col items-center justify-center p-3.5 bg-red-950/40 border border-red-900/50 rounded-xl cursor-not-allowed text-red-400";
+                        slotButton.innerHTML = `<span class="text-xs font-semibold uppercase flex items-center gap-1"><span class="h-1.5 w-1.5 rounded-full bg-red-500"></span>Booked</span><span class="font-sporty text-sm mt-1">${timeLabel}</span>`;
+                        slotButton.disabled = true;
+                    } else if (isRestricted) {
+                        slotButton.className = "slot-btn flex flex-col items-center justify-center p-3.5 bg-orange-950/40 border border-orange-900/50 rounded-xl cursor-not-allowed text-orange-400";
+                        slotButton.innerHTML = `<span class="text-xs font-semibold uppercase">Restoration</span><span class="font-sporty text-sm mt-1">${timeLabel}</span>`;
+                        slotButton.disabled = true;
+                    } else {
+                        // Available
+                        const isPeak = hour >= PEAK_START_HOUR;
+                        const peakBadge = isPeak ? `<span class="text-[9px] bg-yellow-500/20 text-yellow-400 px-1 py-0.5 rounded border border-yellow-500/30">Peak Surcharge</span>` : '';
+                        
+                        slotButton.className = "slot-btn available flex flex-col items-center justify-center p-3.5 bg-slate-900/60 border border-slate-700/60 rounded-xl text-gray-200 cursor-pointer text-center focus:outline-none";
+                        slotButton.innerHTML = `
+                            <div class="flex items-center gap-1 mb-1">
+                                <span class="text-xs font-bold text-cyan-400 font-sporty">Available</span>
+                                ${peakBadge}
+                            </div>
+                            <span class="font-sporty text-sm">${timeLabel}</span>
+                        `;
+
+                        slotButton.addEventListener('click', () => {
+                            selectSlot(hour, slotButton);
+                        });
+                    }
+
+                    slotsGrid.appendChild(slotButton);
+                }
+            }
+
+            function selectSlot(hour, buttonEl) {
+                const prevSelected = slotsGrid.querySelector('.selected-slot');
+                if (prevSelected) {
+                    prevSelected.classList.remove('selected-slot', 'neon-border-green', 'bg-emerald-950/40');
+                    prevSelected.classList.add('bg-slate-900/60', 'border-slate-700/60');
+                    const badge = prevSelected.querySelector('.text-green-400');
+                    if (badge) {
+                        badge.textContent = "Available";
+                        badge.className = "text-xs font-bold text-cyan-400 font-sporty";
+                    }
+                }
+
+                currentBooking.slot = hour;
+                buttonEl.classList.add('selected-slot', 'neon-border-green', 'bg-emerald-950/40');
+                buttonEl.classList.remove('bg-slate-900/60', 'border-slate-700/60');
+                
+                const badge = buttonEl.querySelector('.text-cyan-400');
+                if (badge) {
+                    badge.textContent = "Selected";
+                    badge.className = "text-xs font-bold text-green-400 font-sporty";
+                }
+
+                updatePriceSummary();
+            }
+
+            // Price dynamic summaries
+            function updatePriceSummary() {
+                if (currentBooking.slot === null) {
+                    summaryCard.classList.add('opacity-40');
+                    sumGameName.textContent = "Select a time slot";
+                    sumGameTime.textContent = "--:--";
+                    sumBaseCost.textContent = "₹0";
+                    sumPeakSurcharge.textContent = "₹0";
+                    sumEquipCost.textContent = "₹0";
+                    sumTotalCost.textContent = "₹0";
+                    
+                    submitBtn.disabled = true;
+                    submitBtn.classList.add('opacity-50', 'cursor-not-allowed');
+                    submitBtn.classList.remove('btn-neon-green');
+                    return;
+                }
+
+                summaryCard.classList.remove('opacity-40');
+                submitBtn.disabled = false;
+                submitBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+                submitBtn.classList.add('btn-neon-green');
+
+                const game = GAMES_CONFIG[currentBooking.game];
+                const hour = currentBooking.slot;
+                const isPeak = hour >= PEAK_START_HOUR;
+
+                const baseCost = game.basePrice;
+                const surcharge = isPeak ? PEAK_SURCHARGE : 0;
+                const equipCost = currentBooking.includeEquipment ? game.equipPrice : 0;
+                const total = baseCost + surcharge + equipCost;
+
+                sumGameName.textContent = `${game.icon} ${game.name}`;
+                sumGameTime.textContent = `${formatTimeRange(hour)} (${formatDateReadable(currentBooking.date)})`;
+                sumBaseCost.textContent = `₹${baseCost}`;
+                sumPeakSurcharge.textContent = `₹${surcharge}`;
+                sumEquipCost.textContent = `₹${equipCost}`;
+                sumTotalCost.textContent = `₹${total}`;
+            }
+
+            // ----------------------------------------------------
+            // FORM INPUT VALIDATIONS & DUAL-ACTION SUBMIT
+            // ----------------------------------------------------
+            const nameInput = document.getElementById('user-name');
+            const emailInput = document.getElementById('user-email');
+            const phoneInput = document.getElementById('user-phone');
+
+            function validateInputs() {
+                let isValid = true;
+
+                // Name validation
+                if (nameInput.value.trim() === '') {
+                    document.getElementById('error-name').classList.remove('hidden');
+                    nameInput.classList.add('border-red-500');
+                    isValid = false;
+                } else {
+                    document.getElementById('error-name').classList.add('hidden');
+                    nameInput.classList.remove('border-red-500');
+                }
+
+                // Email validation pattern check
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(emailInput.value.trim())) {
+                    document.getElementById('error-email').classList.remove('hidden');
+                    emailInput.classList.add('border-red-500');
+                    isValid = false;
+                } else {
+                    document.getElementById('error-email').classList.add('hidden');
+                    emailInput.classList.remove('border-red-500');
+                }
+
+                // Phone Validation (exactly 10 digit check)
+                const phoneRegex = /^\d{10}$/;
+                if (!phoneRegex.test(phoneInput.value.trim())) {
+                    document.getElementById('error-phone').classList.remove('hidden');
+                    phoneInput.classList.add('border-red-500');
+                    isValid = false;
+                } else {
+                    document.getElementById('error-phone').classList.add('hidden');
+                    phoneInput.classList.remove('border-red-500');
+                }
+
+                return isValid;
+            }
+
+            // Real-time input error clearing on typing
+            nameInput.addEventListener('input', () => {
+                if (nameInput.value.trim() !== '') {
+                    document.getElementById('error-name').classList.add('hidden');
+                    nameInput.classList.remove('border-red-500');
+                }
+            });
+            emailInput.addEventListener('input', () => {
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (emailRegex.test(emailInput.value.trim())) {
+                    document.getElementById('error-email').classList.add('hidden');
+                    emailInput.classList.remove('border-red-500');
+                }
+            });
+            phoneInput.addEventListener('input', () => {
+                const phoneRegex = /^\d{10}$/;
+                if (phoneRegex.test(phoneInput.value.trim())) {
+                    document.getElementById('error-phone').classList.add('hidden');
+                    phoneInput.classList.remove('border-red-500');
+                }
+            });
+
+            // Form Submit Trigger
+            bookingFormInner.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                if (!validateInputs()) {
+                    return; // Input validations failed
+                }
+
+                if (currentBooking.slot === null) {
+                    showToast("Please choose an available hour slot first.", "error");
+                    return;
+                }
+
+                const name = nameInput.value.trim();
+                const email = emailInput.value.trim();
+                const phone = phoneInput.value.trim();
+                
+                const selectedDate = currentBooking.date;
+                const selectedGame = currentBooking.game;
+                const selectedHour = currentBooking.slot;
+                const totalInvoice = sumTotalCost.textContent;
+                const gameConfig = GAMES_CONFIG[selectedGame];
+
+                // Verify slot is still open (prevent race condition simulated inside client memory)
+                const isConflict = bookingsMasterList.some(
+                    b => b.date === selectedDate && b.game === selectedGame && b.slot === selectedHour
+                );
+
+                if (isConflict) {
+                    showToast("Sorry, this slot was just booked. Choose another.", "error");
+                    return;
+                }
+
+                // Booking dataset creation
+                const bookingRecord = {
+                    id: 'TT-' + Math.floor(100000 + Math.random() * 900000),
+                    name: name,
+                    email: email,
+                    phone: phone,
+                    game: selectedGame,
+                    date: selectedDate,
+                    slot: selectedHour,
+                    equipment: currentBooking.includeEquipment,
+                    totalCost: totalInvoice,
+                    timestamp: Date.now()
+                };
+
+                // Push to Master Booking local array list
+                bookingsMasterList.push(bookingRecord);
+                localStorage.setItem('turfBookings', JSON.stringify(bookingsMasterList));
+
+                // Re-render and Reset Form variables
+                renderSlots();
+                renderMyBookings();
+                bookingFormInner.reset();
+                
+                currentBooking.slot = null;
+                currentBooking.includeEquipment = false;
+                includeEquipCheckbox.checked = false;
+                updatePriceSummary();
+
+                showToast(`🎉 Slot Reserved! Dispatching Invoice...`, "success");
+
+                // Launch WhatsApp Notification
+                launchWhatsAppInvoice(bookingRecord);
+            });
+
+            // ----------------------------------------------------
+            // WHATSAPP API INVOICE SCRIPT
+            // ----------------------------------------------------
+            function launchWhatsAppInvoice(record) {
+                const gameConfig = GAMES_CONFIG[record.game];
+                const equipmentText = record.equipment ? "Included" : "None";
+                const peakBadge = record.slot >= PEAK_START_HOUR ? " (Peak Floodlights Surcharge Applied)" : "";
+
+                // Construct full structured invoice invoice message
+                const textMessage = `⚡ *THUNDER TURF ARENA INVOICE* ⚡\n` +
+                                   `-----------------------------------\n` +
+                                   `*Ticket ID:* ${record.id}\n` +
+                                   `*Customer Name:* ${record.name}\n` +
+                                   `*Contact Number:* ${record.phone}\n` +
+                                   `*Official Email:* ${record.email}\n` +
+                                   `-----------------------------------\n` +
+                                   `*Arena booked:* ${gameConfig.icon} ${gameConfig.name}\n` +
+                                   `*Match Date:* ${formatDateReadable(record.date)}\n` +
+                                   `*Time Session:* ${formatTimeRange(record.slot)}${peakBadge}\n` +
+                                   `*Equipments:* ${equipmentText}\n` +
+                                   `-----------------------------------\n` +
+                                   `*Total Bill:* ${record.totalCost} (Paid)\n` +
+                                   `*Booking Status:* Confirmed ✅\n` +
+                                   `-----------------------------------\n` +
+                                   `Thank you for booking with Thunder Turf Arena! We will see you at the pitch! 🏟️`;
+
+                const urlEncoded = encodeURIComponent(textMessage);
+                const whatsappUrl = `https://api.whatsapp.com/send?phone=${WHATSAPP_TARGET}&text=${urlEncoded}`;
+                
+                // Open WhatsApp API in new window tab
+                window.open(whatsappUrl, '_blank');
+            }
+
+            // ----------------------------------------------------
+            // PUBLIC CLIENT: RENDER MY TICKETS LIST
+            // ----------------------------------------------------
+            function renderMyBookings() {
+                myBookingsList.innerHTML = '';
+
+                // Filter bookings by phone number matches if available, but for standalone we display bookings
+                // made in this browser environment. We retrieve them from the master list (filtered or show all).
+                // To keep it simple, we show all bookings stored in localStorage.
+                if (bookingsMasterList.length === 0) {
+                    myBookingsList.innerHTML = `
+                        <div class="col-span-full text-center py-8 text-gray-500 border border-dashed border-slate-800 rounded-2xl bg-slate-900/30">
+                            <p class="text-sm">No active bookings found in this browser.</p>
+                            <p class="text-xs text-gray-600 mt-1">Book an arena slot to generate tickets.</p>
+                        </div>
+                    `;
+                    return;
+                }
+
+                // Sort newest first
+                const sorted = [...bookingsMasterList].sort((a, b) => b.timestamp - a.timestamp);
+
+                sorted.forEach(booking => {
+                    const gameData = GAMES_CONFIG[booking.game];
+                    const card = document.createElement('div');
+                    card.className = "glass-card p-5 rounded-2xl flex flex-col justify-between hover:border-emerald-500/30";
+                    
+                    card.innerHTML = `
+                        <div>
+                            <div class="flex items-start justify-between mb-3">
+                                <div>
+                                    <span class="text-[10px] uppercase font-bold text-gray-500 tracking-wider">Ticket ID: ${booking.id}</span>
+                                    <h4 class="font-bold text-lg text-white mt-0.5">${gameData.icon} ${gameData.name}</h4>
+                                </div>
+                                <span class="text-xs bg-slate-800 text-cyan-400 border border-slate-700/80 px-2.5 py-1 rounded-full font-sporty">
+                                    Confirmed
+                                </span>
+                            </div>
+                            
+                            <div class="space-y-1.5 text-sm text-gray-400">
+                                <div class="flex justify-between">
+                                    <span>👤 Player:</span>
+                                    <span class="text-white font-medium truncate max-w-[150px]">${booking.name}</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>📅 Date:</span>
+                                    <span class="text-white font-medium">${formatDateReadable(booking.date)}</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>⏰ Session:</span>
+                                    <span class="text-white font-medium">${formatTimeRange(booking.slot)}</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>🛡️ Equipment:</span>
+                                    <span class="${booking.equipment ? 'text-green-400' : 'text-gray-500'} font-medium">
+                                        ${booking.equipment ? 'Included' : 'None'}
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="border-t border-slate-800/80 mt-4 pt-4 flex items-center justify-between">
+                            <div>
+                                <div class="text-[10px] text-gray-500 uppercase">Paid Total</div>
+                                <div class="font-bold text-xl text-white font-sporty">${booking.totalCost}</div>
+                            </div>
+                            <button type="button" class="cancel-ticket-btn text-xs text-red-400 hover:text-red-300 border border-red-950/80 bg-red-950/10 hover:bg-red-950/40 px-3.5 py-1.5 rounded-xl transition duration-200" data-id="${booking.id}">
+                                Cancel
+                            </button>
+                        </div>
+                    `;
+
+                    // Bind cancellation handler
+                    card.querySelector('.cancel-ticket-btn').addEventListener('click', () => {
+                        cancelBooking(booking.id);
+                    });
+
+                    myBookingsList.appendChild(card);
+                });
+            }
+
+            function cancelBooking(id) {
+                if (!confirm("Are you sure you want to cancel this booking slot? The slot will be instantly released for other players.")) {
+                    return;
+                }
+
+                const index = bookingsMasterList.findIndex(b => b.id === id);
+                if (index > -1) {
+                    bookingsMasterList.splice(index, 1);
+                    localStorage.setItem('turfBookings', JSON.stringify(bookingsMasterList));
+                    
+                    renderSlots();
+                    renderMyBookings();
+                    showToast("🗑️ Booking successfully canceled.", "success");
+                }
+            }
+
+            // ----------------------------------------------------
+            // ADMIN LIVE DASHBOARD RENDER
+            // ----------------------------------------------------
+            function renderAdminDashboard() {
+                const tbody = document.getElementById('admin-bookings-table-body');
+                const emptyState = document.getElementById('admin-table-empty');
+                tbody.innerHTML = '';
+
+                // Calculate statistics
+                const totalBookings = bookingsMasterList.length;
+                let totalRevenue = 0;
+                let fbCount = 0;
+                let fbRev = 0;
+                let crCount = 0;
+                let crRev = 0;
+                let bdCount = 0;
+                let bdRev = 0;
+
+                bookingsMasterList.forEach(b => {
+                    // Extract numeric total cost
+                    const rawCostStr = b.totalCost.replace(/[^\d]/g, '');
+                    const numericCost = parseInt(rawCostStr) || 0;
+                    totalRevenue += numericCost;
+
+                    if (b.game === 'football') {
+                        fbCount++;
+                        fbRev += numericCost;
+                    } else if (b.game === 'cricket') {
+                        crCount++;
+                        crRev += numericCost;
+                    } else if (b.game === 'badminton') {
+                        bdCount++;
+                        bdRev += numericCost;
+                    }
+                });
+
+                // Update widgets content
+                document.getElementById('stat-total-count').textContent = totalBookings;
+                document.getElementById('stat-total-revenue').textContent = `₹${totalRevenue}`;
+                document.getElementById('stat-football-count').textContent = fbCount;
+                document.getElementById('stat-football-rev').textContent = `₹${fbRev} earned`;
+                document.getElementById('stat-cricket-count').textContent = crCount;
+                document.getElementById('stat-cricket-rev').textContent = `₹${crRev} earned`;
+
+                if (totalBookings === 0) {
+                    emptyState.classList.remove('hidden');
+                    return;
+                }
+                emptyState.classList.add('hidden');
+
+                // Sort admin listings newest first
+                const sortedList = [...bookingsMasterList].sort((a, b) => b.timestamp - a.timestamp);
+
+                sortedList.forEach(booking => {
+                    const gameData = GAMES_CONFIG[booking.game];
+                    const tr = document.createElement('tr');
+                    tr.className = "hover:bg-slate-900/40 transition duration-150";
+                    
+                    tr.innerHTML = `
+                        <td class="px-6 py-4 font-bold text-white">${booking.name}</td>
+                        <td class="px-6 py-4">
+                            <div class="text-xs text-gray-400">📞 ${booking.phone}</div>
+                            <div class="text-xs text-gray-500 mt-0.5">📧 ${booking.email}</div>
+                        </td>
+                        <td class="px-6 py-4">
+                            <span class="px-2.5 py-1 rounded-full text-xs font-semibold ${
+                                booking.game === 'football' ? 'bg-emerald-950 text-emerald-400 border border-emerald-900/50' : 
+                                booking.game === 'cricket' ? 'bg-sky-950 text-sky-400 border border-sky-900/50' : 
+                                'bg-orange-950 text-orange-400 border border-orange-900/50'
+                            }">
+                                ${gameData.icon} ${gameData.name}
+                            </span>
+                        </td>
+                        <td class="px-6 py-4 font-mono text-xs">${formatDateReadable(booking.date)}</td>
+                        <td class="px-6 py-4 font-mono text-xs">${formatTimeRange(booking.slot)}</td>
+                        <td class="px-6 py-4 font-bold font-sporty text-neonGreen text-sm">${booking.totalCost}</td>
+                        <td class="px-6 py-4 text-center">
+                            <button class="admin-del-btn text-xs text-red-500 hover:text-red-400 font-semibold border border-red-950 px-3 py-1.5 rounded-lg hover:bg-red-950/20 transition" data-id="${booking.id}">
+                                Delete
+                            </button>
+                        </td>
+                    `;
+
+                    // Bind Admin Delete Button
+                    tr.querySelector('.admin-del-btn').addEventListener('click', () => {
+                        deleteBookingFromAdmin(booking.id);
+                    });
+
+                    tbody.appendChild(tr);
+                });
+            }
+
+            function deleteBookingFromAdmin(id) {
+                if (confirm(`Cancel booking ID ${id}? This deletes it from the localStorage database and releases the slot.`)) {
+                    const idx = bookingsMasterList.findIndex(b => b.id === id);
+                    if (idx > -1) {
+                        bookingsMasterList.splice(idx, 1);
+                        localStorage.setItem('turfBookings', JSON.stringify(bookingsMasterList));
+                        renderAdminDashboard();
+                        showToast("Booking deleted successfully.", "error");
+                    }
+                }
+            }
+
+            // ----------------------------------------------------
+            // UTILITIES & DATA SEEDING
+            // ----------------------------------------------------
+            function initializeDummyBookings() {
+                const today = getLocalDateString(new Date());
+                const tomorrow = new Date();
+                tomorrow.setDate(tomorrow.getDate() + 1);
+                const tomorrowStr = getLocalDateString(tomorrow);
+
+                bookingsMasterList = [
+                    {
+                        id: 'TT-893042',
+                        name: 'Rahul Sharma',
+                        email: 'rahul@example.com',
+                        phone: '9843510823',
+                        game: 'football',
+                        date: today,
+                        slot: 10,
+                        equipment: false,
+                        totalCost: '₹800',
+                        timestamp: Date.now() - 3600000 * 3
+                    },
+                    {
+                        id: 'TT-193840',
+                        name: 'Priya Patel',
+                        email: 'priya@example.com',
+                        phone: '9876543210',
+                        game: 'cricket',
+                        date: today,
+                        slot: 19, // Peak slot
+                        equipment: true,
+                        totalCost: '₹1500', // 1000 + 200 peak + 300 equip
+                        timestamp: Date.now() - 3600000 * 2
+                    },
+                    {
+                        id: 'TT-482039',
+                        name: 'Amit Kumar',
+                        email: 'amit@example.com',
+                        phone: '9654321087',
+                        game: 'badminton',
+                        date: tomorrowStr,
+                        slot: 8,
+                        equipment: true,
+                        totalCost: '₹650', // 500 + 150 equip
+                        timestamp: Date.now() - 3600000
+                    }
+                ];
+
+                localStorage.setItem('turfBookings', JSON.stringify(bookingsMasterList));
+            }
+
+            function getLocalDateString(dateObj) {
+                const year = dateObj.getFullYear();
+                const month = String(dateObj.getMonth() + 1).padStart(2, '0');
+                const day = String(dateObj.getDate()).padStart(2, '0');
+                return `${year}-${month}-${day}`;
+            }
+
+            function formatDateReadable(dateStr) {
+                const date = new Date(dateStr);
+                return date.toLocaleDateString('en-IN', { weekday: 'short', month: 'short', day: 'numeric' });
+            }
+
+            function formatTimeRange(hour24) {
+                const startHour = hour24 % 12 || 12;
+                const startAmpm = hour24 >= 12 ? 'PM' : 'AM';
+                
+                const endHour24 = hour24 + 1;
+                const endHour = endHour24 % 12 || 12;
+                const endAmpm = endHour24 >= 12 ? 'PM' : 'AM';
+                
+                return `${startHour}:00 ${startAmpm} - ${endHour}:00 ${endAmpm}`;
+            }
+
+            function showToast(message, type = "success") {
+                const toast = document.createElement('div');
+                toast.className = `fixed bottom-5 right-5 z-50 flex items-center p-4 rounded-xl shadow-2xl border text-sm max-w-md toast-slide-in ${
+                    type === "success" 
+                    ? "bg-slate-900 border-emerald-500/80 text-emerald-400" 
+                    : "bg-slate-900 border-red-500/80 text-red-400"
+                }`;
+                
+                const icon = type === "success" ? "✅" : "⚠️";
+                toast.innerHTML = `<span class="mr-3 text-lg">${icon}</span> <span>${message}</span>`;
+                
+                document.body.appendChild(toast);
+                
+                setTimeout(() => {
+                    toast.style.transition = "all 0.5s ease";
+                    toast.style.opacity = "0";
+                    toast.style.transform = "translateY(20px)";
+                    setTimeout(() => {
+                        toast.remove();
+                    }, 500);
+                }, 4000);
+            }
+
+            // ----------------------------------------------------
+            // EVENT LISTENERS
+            // ----------------------------------------------------
+            dateInput.addEventListener('change', (e) => {
+                currentBooking.date = e.target.value;
+                updateClosureBanner(currentBooking.date);
+                renderSlots();
+            });
+
+            gameTabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    gameTabs.forEach(t => {
+                        t.classList.remove('neon-border-green', 'text-green-400', 'bg-emerald-950/20');
+                        t.classList.add('border-slate-800', 'text-gray-400');
+                    });
+
+                    tab.classList.remove('border-slate-800', 'text-gray-400');
+                    tab.classList.add('neon-border-green', 'text-green-400', 'bg-emerald-950/20');
+
+                    currentBooking.game = tab.getAttribute('data-game');
+                    renderSlots();
+                });
+            });
+
+            includeEquipCheckbox.addEventListener('change', (e) => {
+                currentBooking.includeEquipment = e.target.checked;
+                updatePriceSummary();
+            });
+
+            // Mobile Menu Click handlers
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                const icon = mobileMenuBtn.querySelector('i');
+                icon.className = mobileMenu.classList.contains('hidden') ? 'fa-solid fa-bars text-2xl' : 'fa-solid fa-xmark text-2xl';
+            });
+
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenuBtn.querySelector('i').className = 'fa-solid fa-bars text-2xl';
+                });
+            });
+
+            // ----------------------------------------------------
+            // SECRET KEYBOARD LISTENERS FOR ADMIN PORTAL (Backdoor)
+            // ----------------------------------------------------
+            // 1. Typing 'admin' in sequence anywhere on the page redirects to #admin
+            let keysPressed = [];
+            const secretCode = 'admin';
+            window.addEventListener('keydown', (e) => {
+                keysPressed.push(e.key.toLowerCase());
+                keysPressed = keysPressed.slice(-secretCode.length);
+                if (keysPressed.join('') === secretCode) {
+                    keysPressed = [];
+                    window.location.hash = '#admin';
+                    showToast("🔓 Admin Mode Triggered!", "success");
+                }
+
+                // 2. Alternatively, pressing Ctrl + Shift + A redirects to #admin
+                if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'a') {
+                    e.preventDefault();
+                    window.location.hash = '#admin';
+                    showToast("🔓 Admin Mode Triggered!", "success");
+                }
+            });
+
+            // ----------------------------------------------------
+            // PAGE STARTUP CALLS
+            // ----------------------------------------------------
+            updateClosureBanner(currentBooking.date);
+            renderSlots();
+            renderMyBookings();
+        });
+    </script>
+</body>
+</html>
